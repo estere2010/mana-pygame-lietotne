@@ -16,3 +16,6 @@ pygame.display.set_caption("SPĒLE")
 fonts = pygame.font.SysFont("Arial", 24, bold=True)
 
 izveles = ["Akmens", "Sķēres", "Papīrīts"]
+speletaja_punkti = 0
+datora_punkti = 0
+uzvarai_vajag = int(input("Ievadi, līdz cik punktiem gribi spēlēt: "))
