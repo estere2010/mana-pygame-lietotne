@@ -1,3 +1,7 @@
 # mana-pygame-lietotne
 Estere Truksne, 10.b Kā tev iet?
 es
+##Licnce
+Es izvēlējos MIT Licenci, jo tā ir vienkārša. Citi var brīvi to izmantot, norādot mani kā sākotnējo koda autoru.
+##Datu drošība
+Mana spēle nevāc, neuzglabā un nepārsūta lietotāja personas datus. Lietotāja privātums ir pilnībā aizsargāts.
