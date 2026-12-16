@@ -39,3 +39,11 @@ if taustini[pygame.K_UP]:
         speletajs.y -= 5
 if taustini[pygame.K_DOWN]:
         speletajs.y += 5
+
+if speletajs.colliderect(siena):
+    dzivibas -= 1
+    speletajs.x = 40
+    speletajs.y = 180
+if dzivibas == 0:
+    print("Zaudēji! Beidzās dzīvības.")
+    darbojas = False
