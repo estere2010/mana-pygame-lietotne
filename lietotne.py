@@ -47,3 +47,11 @@ if speletajs.colliderect(siena):
 if dzivibas == 0:
     print("Zaudēji! Beidzās dzīvības.")
     darbojas = False
+
+if speletajs.colliderect(finiss):
+    punkti += 1
+    speletajs.x = 40
+    speletajs.y = 180
+    if punkti == merkis:
+        print(f"APSVEICU! Tu sasniedzi {merkis} punktus un uzvarēji!")
+        darbojas = False
