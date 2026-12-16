@@ -29,3 +29,13 @@ while darbojas:
     for notikums in pygame.event.get():
         if notikums.type == pygame.QUIT:
             darbojas = False
+
+taustini = pygame.key.get_pressed()
+if taustini[pygame.K_LEFT]:
+        speletajs.x -= 5
+if taustini[pygame.K_RIGHT]:
+        speletajs.x += 5
+if taustini[pygame.K_UP]:
+        speletajs.y -= 5
+if taustini[pygame.K_DOWN]:
+        speletajs.y += 5
