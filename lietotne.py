@@ -30,28 +30,28 @@ while darbojas:
         if notikums.type == pygame.QUIT:
             darbojas = False
 
-taustini = pygame.key.get_pressed()
-if taustini[pygame.K_LEFT]:
-        speletajs.x -= 5
-if taustini[pygame.K_RIGHT]:
-        speletajs.x += 5
-if taustini[pygame.K_UP]:
-        speletajs.y -= 5
-if taustini[pygame.K_DOWN]:
-        speletajs.y += 5
+    taustini = pygame.key.get_pressed()
+    if taustini[pygame.K_LEFT]:
+            speletajs.x -= 5
+    if taustini[pygame.K_RIGHT]:
+            speletajs.x += 5
+    if taustini[pygame.K_UP]:
+            speletajs.y -= 5
+    if taustini[pygame.K_DOWN]:
+            speletajs.y += 5
 
-if speletajs.colliderect(siena):
-    dzivibas -= 1
-    speletajs.x = 40
-    speletajs.y = 180
-if dzivibas == 0:
-    print("Zaudēji! Beidzās dzīvības.")
-    darbojas = False
-
-if speletajs.colliderect(finiss):
-    punkti += 1
-    speletajs.x = 40
-    speletajs.y = 180
-    if punkti == merkis:
-        print(f"APSVEICU! Tu sasniedzi {merkis} punktus un uzvarēji!")
+    if speletajs.colliderect(siena):
+        dzivibas -= 1
+        speletajs.x = 40
+        speletajs.y = 180
+    if dzivibas == 0:
+        print("Zaudēji! Beidzās dzīvības.")
         darbojas = False
+
+    if speletajs.colliderect(finiss):
+        punkti += 1
+        speletajs.x = 40
+        speletajs.y = 180
+        if punkti == merkis:
+            print(f"APSVEICU! Tu sasniedzi {merkis} punktus un uzvarēji!")
+            darbojas = False
