@@ -1,5 +1,6 @@
 Sveika, pasaule! Drīz te būs mans pygame spēle!
 
+merkis =int(input("Ievadi, līdz cik punktiem gribi spālēt: "))
 import pygame
 pygame.init()
 
@@ -20,3 +21,6 @@ speletaja_bilde = pygame.transform.scale(speletaja_bilde, (40, 40))
 speletajs = pygame.Rect(40, 180, 40, 40)
 siena = pygame.Rect(280, 80, 40, 240)
 finiss = pygame.Rect(520, 0, 40, 400)
+
+punkti = 0
+dzivibas = 3
