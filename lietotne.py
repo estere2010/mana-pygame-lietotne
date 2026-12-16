@@ -14,3 +14,6 @@ ATRUMS = 5                       # Spēlētāja kustības ātrums
 ekrans = pygame.display.set_mode((PLATUMS, AUGSTUMS))
 pygame.display.set_caption("SPĒLE")
 fonts = pygame.font.SysFont("Arial", 24, bold=True)
+
+speletaja_bilde = pygame.image.load("masina_opengameart.png")
+speletaja_bilde = pygame.transform.scale(speletaja_bilde, (40, 40))
