@@ -1,5 +1,3 @@
-Sveika, pasaule! Drīz te būs mans pygame spēle!
-
 merkis =int(input("Ievadi, līdz cik punktiem gribi spālēt: "))
 import pygame
 pygame.init()
