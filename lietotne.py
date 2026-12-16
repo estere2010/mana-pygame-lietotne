@@ -67,3 +67,5 @@ while darbojas:
 
     pygame.display.flip()
     pulkstenis.tick(60)
+
+pygame.quit()
