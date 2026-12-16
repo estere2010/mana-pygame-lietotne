@@ -11,6 +11,7 @@ ATRUMS = 5                       # Spēlētāja kustības ātrums
 
 ekrans = pygame.display.set_mode((PLATUMS, AUGSTUMS))
 pygame.display.set_caption("SPĒLE")
+pulkstenis = pygame.time.Clock()
 fonts = pygame.font.SysFont("Arial", 24, bold=True)
 
 speletaja_bilde = pygame.image.load("masina_opengameart.png")
@@ -61,5 +62,7 @@ while darbojas:
     pygame.draw.rect(ekrans, (50, 200, 100), finiss)
     ekrans.blit(speletaja_bilde, speletajs)
 
-teksts = fonts.render(f"Punkti: {punkti}/{merkis}   Dzīvības: {dzivibas}", True, (255, 255, 255))
-ekrans.blit(teksts, (15, 15))
+    teksts = fonts.render(f"Punkti: {punkti}/{merkis}   Dzīvības: {dzivibas}", True, (255, 255, 255))
+    ekrans.blit(teksts, (15, 15))
+    
+    pulkstenis.tick(60)
