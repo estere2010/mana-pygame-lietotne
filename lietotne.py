@@ -1,8 +1,8 @@
-merkis =int(input("Ievadi, līdz cik punktiem gribi spālēt: "))
+merkis =int(input("Ievadi, līdz cik punktiem gribi spēlēt: "))
 import pygame
 pygame.init()
 
-PLATUMS = 400
+PLATUMS = 600
 AUGSTUMS = 400
 FONA_KRASA = (25, 30, 45)        # Tumši zils fons (R, G, B)
 SPELETAJA_KRASA = (50, 200, 120) # Zaļš spēlētājs
@@ -25,7 +25,7 @@ punkti = 0
 dzivibas = 3
 
 #Spēles cikls
-# darbojas = True
+darbojas = True
 while darbojas:
         for notikums in pygame.event.get():
             if notikums.type == pygame.QUIT:
