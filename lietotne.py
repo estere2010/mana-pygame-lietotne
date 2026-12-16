@@ -55,3 +55,9 @@ while darbojas:
         if punkti == merkis:
             print(f"APSVEICU! Tu sasniedzi {merkis} punktus un uzvarēji!")
             darbojas = False
+
+    ekrans.fill((30, 30, 50))
+    pygame.draw.rect(ekrans, (220, 50, 50), siena)
+    pygame.draw.rect(ekrans, (50, 200, 100), finiss)
+    ekrans.blit(speletaja_bilde, speletajs)
+
