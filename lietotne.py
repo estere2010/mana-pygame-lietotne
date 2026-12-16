@@ -61,3 +61,5 @@ while darbojas:
     pygame.draw.rect(ekrans, (50, 200, 100), finiss)
     ekrans.blit(speletaja_bilde, speletajs)
 
+teksts = fonts.render(f"Punkti: {punkti}/{merkis}   Dzīvības: {dzivibas}", True, (255, 255, 255))
+ekrans.blit(teksts, (15, 15))
