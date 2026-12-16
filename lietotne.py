@@ -25,47 +25,47 @@ punkti = 0
 dzivibas = 3
 
 #Spēles cikls
-darbojas = True
+# darbojas = True
 while darbojas:
-    for notikums in pygame.event.get():
-        if notikums.type == pygame.QUIT:
+        for notikums in pygame.event.get():
+            if notikums.type == pygame.QUIT:
+                darbojas = False
+
+        taustini = pygame.key.get_pressed()
+        if taustini[pygame.K_LEFT]:
+                speletajs.x -= 5
+        if taustini[pygame.K_RIGHT]:
+                speletajs.x += 5
+        if taustini[pygame.K_UP]:
+                speletajs.y -= 5
+        if taustini[pygame.K_DOWN]:
+                speletajs.y += 5
+
+        if speletajs.colliderect(siena):
+            dzivibas -= 1
+            speletajs.x = 40
+            speletajs.y = 180
+        if dzivibas == 0:
+            print("Zaudēji! Beidzās dzīvības.")
             darbojas = False
 
-    taustini = pygame.key.get_pressed()
-    if taustini[pygame.K_LEFT]:
-            speletajs.x -= 5
-    if taustini[pygame.K_RIGHT]:
-            speletajs.x += 5
-    if taustini[pygame.K_UP]:
-            speletajs.y -= 5
-    if taustini[pygame.K_DOWN]:
-            speletajs.y += 5
+        if speletajs.colliderect(finiss):
+            punkti += 1
+            speletajs.x = 40
+            speletajs.y = 180
+            if punkti == merkis:
+                print(f"APSVEICU! Tu sasniedzi {merkis} punktus un uzvarēji!")
+                darbojas = False
 
-    if speletajs.colliderect(siena):
-        dzivibas -= 1
-        speletajs.x = 40
-        speletajs.y = 180
-    if dzivibas == 0:
-        print("Zaudēji! Beidzās dzīvības.")
-        darbojas = False
+        ekrans.fill((30, 30, 50))
+        pygame.draw.rect(ekrans, (220, 50, 50), siena)
+        pygame.draw.rect(ekrans, (50, 200, 100), finiss)
+        ekrans.blit(speletaja_bilde, speletajs)
 
-    if speletajs.colliderect(finiss):
-        punkti += 1
-        speletajs.x = 40
-        speletajs.y = 180
-        if punkti == merkis:
-            print(f"APSVEICU! Tu sasniedzi {merkis} punktus un uzvarēji!")
-            darbojas = False
+        teksts = fonts.render(f"Punkti: {punkti}/{merkis}   Dzīvības: {dzivibas}", True, (255, 255, 255))
+        ekrans.blit(teksts, (15, 15))
 
-    ekrans.fill((30, 30, 50))
-    pygame.draw.rect(ekrans, (220, 50, 50), siena)
-    pygame.draw.rect(ekrans, (50, 200, 100), finiss)
-    ekrans.blit(speletaja_bilde, speletajs)
-
-    teksts = fonts.render(f"Punkti: {punkti}/{merkis}   Dzīvības: {dzivibas}", True, (255, 255, 255))
-    ekrans.blit(teksts, (15, 15))
-
-    pygame.display.flip()
-    pulkstenis.tick(60)
+        pygame.display.flip()
+        pulkstenis.tick(60)
 
 pygame.quit()
