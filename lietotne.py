@@ -64,5 +64,6 @@ while darbojas:
 
     teksts = fonts.render(f"Punkti: {punkti}/{merkis}   Dzīvības: {dzivibas}", True, (255, 255, 255))
     ekrans.blit(teksts, (15, 15))
-    
+
+    pygame.display.flip()
     pulkstenis.tick(60)
