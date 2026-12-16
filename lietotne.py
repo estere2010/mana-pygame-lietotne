@@ -24,3 +24,10 @@ finiss = pygame.Rect(520, 0, 40, 400)
 
 punkti = 0
 dzivibas = 3
+
+#Spēles cikls
+darbojas = True
+while darbojas:
+    for notikums in pygame.event.get():
+        if notikums.type == pygame.QUIT:
+            darbojas = False
