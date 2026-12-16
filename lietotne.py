@@ -16,3 +16,7 @@ fonts = pygame.font.SysFont("Arial", 24, bold=True)
 
 speletaja_bilde = pygame.image.load("masina_opengameart.png")
 speletaja_bilde = pygame.transform.scale(speletaja_bilde, (40, 40))
+
+speletajs = pygame.Rect(40, 180, 40, 40)
+siena = pygame.Rect(280, 80, 40, 240)
+finiss = pygame.Rect(520, 0, 40, 400)
