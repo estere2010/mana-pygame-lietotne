@@ -14,6 +14,7 @@ es
 - **Atvērt VSCode**
 - **Ierakstīt Git Clone**
 - **Iekopēt HTTPS saiti un izvēlēties vietu, kur glabāt repozitoriju**
+- **Instalē Pygame ierakstos terminālī python -m pip install pygame**
 - **Spied play**
 
 ## MI izmantošana
